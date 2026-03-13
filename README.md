@@ -12,8 +12,10 @@ Hi, I'm Sahil 👋
 
 🚀 Projects  
 📍 CNN-LSTM Stock Forecasting  
-📍 Weather Data Analysis (Air Pressure Focus)  
+📍 Weather Data Analysis   
 📍 Ramayana Fact-Checking AI  
-
+📍 MEDI- DETECTOR
+📍 Quantum-Core-Gaming Website
+📍 Heart Disease Prediction
 📫 Connect with me  
 LinkedIn: www.linkedin.com/in/sahil-wadhwa-a93306320
