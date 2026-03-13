@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi, I'm Sahil 👋  
 
-<!--
-**sahilwadhwaofficial-star/sahilwadhwaofficial-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student  
+📊 Data Science & Machine Learning Enthusiast  
+📌 Interested in AI, Forecasting & NLP  
 
-Here are some ideas to get you started:
+🔧 Skills  
+- Python, Pandas, NumPy  
+- Machine Learning, Deep Learning  
+- Data Visualization  
+- Git & GitHub  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Projects  
+📍 CNN-LSTM Stock Forecasting  
+📍 Weather Data Analysis (Air Pressure Focus)  
+📍 Ramayana Fact-Checking AI  
+
+📫 Connect with me  
+LinkedIn: www.linkedin.com/in/sahil-wadhwa-a93306320
