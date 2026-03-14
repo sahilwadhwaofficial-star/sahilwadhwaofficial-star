@@ -2,7 +2,7 @@ Hi, I'm Sahil 👋
 
 🎓 BCA Student  
 📊 Data Science & Machine Learning Enthusiast  
-📌 Interested in AI, Forecasting, NLP & Data Analytics  
+📌 Interested in AI, Forecasting, NLP & Data Science
 
 🔧 Skills  
 
